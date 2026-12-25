@@ -1,6 +1,2 @@
-fastapi==0.116.1
-uvicorn==0.35.0
-openai==1.99.1
-python-dotenv==1.1.1
-jinja2==3.1.6
-python-multipart==0.0.20
+# No third-party packages: notes_app.py uses only the standard library (os, datetime).
+# The launchers run "pip install -r requirements.txt", which is a no-op for this file.
